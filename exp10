@@ -7,3 +7,4 @@ git add .
 git commit -m "Updated in branch"
 git checkout main
 git merge newbranch
+git repo 
